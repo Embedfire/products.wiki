@@ -2,8 +2,9 @@
 
 ## 资料下载链接
 野火STM32H743 Pro开发板资料链接：
-* 链接：https://pan.baidu.com/s/1-O0bZ7JzGdWR2aXaHS3K3A 
-* 提取码：qo0n 
+* 链接：https://pan.baidu.com/s/1nx3sha92Ppjn_2U6o6NW7Q 
+* 提取码：niw3 
+
 
 
 
