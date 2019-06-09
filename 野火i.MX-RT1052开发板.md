@@ -8,8 +8,9 @@
 3. 【i.MX RT1052 Mini底板】
 4. 【i.MX RT1052 Pro底板】
    
-* 链接：https://pan.baidu.com/s/1tbY4Ns2W_qlbQneShR5NCg 
-* 提取码：tpec 
+* 链接：https://pan.baidu.com/s/1CLMKL8JQ_gnYj1xRwlzx6A 
+* 提取码：xhwt 
+
 
 若以上链接失效，请使用以下链接：
 * 链接：https://pan.baidu.com/s/11PeROamP1YUgGDlylRJK0Q 
