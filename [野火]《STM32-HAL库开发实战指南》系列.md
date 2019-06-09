@@ -4,8 +4,9 @@
 
 
 [野火]《STM32 HAL库开发实战指南》系列：
-* 链接：https://pan.baidu.com/s/1QVwB3has_FL044SY_wBCWQ 
-* 提取码：dqk7 
+* 链接：https://pan.baidu.com/s/1tY5UXuzlPgn6-0kCcWuwgQ 
+* 提取码：qwfb 
+
 
 
 ## 产品图片
