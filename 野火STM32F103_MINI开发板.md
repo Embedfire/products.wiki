@@ -2,8 +2,13 @@
 
 ## 资料下载链接
 野火STM32F103_MINI开发板资料链接：
-* 链接：https://pan.baidu.com/s/1sN8xeAv9gxeVodcxTPjnYg 
-* 提取码：ptpm 
+* 资料盘 链接：https://pan.baidu.com/s/1wIYPU2u_KPndpOH-f074Yw 
+* 提取码：924h 
+
+
+* 视频盘 链接：https://pan.baidu.com/s/1b0V1RSUNfvWT23zesX5JzQ 
+* 提取码：xrns 
+
 
 
 ## 产品图片
