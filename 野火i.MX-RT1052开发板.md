@@ -8,13 +8,13 @@
 3. 【i.MX RT1052 Mini底板】
 4. 【i.MX RT1052 Pro底板】
    
+* 链接：https://pan.baidu.com/s/1UscgNZ_Srj0BosjihvZSxA 
+* 提取码：to3d 
+
+若以上链接失效，请使用以下链接：
 * 链接：https://pan.baidu.com/s/1CLMKL8JQ_gnYj1xRwlzx6A 
 * 提取码：xhwt 
 
-
-若以上链接失效，请使用以下链接：
-* 链接：https://pan.baidu.com/s/11PeROamP1YUgGDlylRJK0Q 
-* 提取码：iqwr 
 
 
 
