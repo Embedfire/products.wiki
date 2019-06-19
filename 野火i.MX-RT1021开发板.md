@@ -2,8 +2,8 @@
 
 ## 资料下载链接
 野火i.MX RT1021开发板配套资料：
-* 链接：https://pan.baidu.com/s/1NwKq5-czPsCnEe6cg-7kDA 
-* 提取码：pngr 
+* 链接：https://pan.baidu.com/s/13kNq9uASGvRaHxl1TzsrKg 
+* 提取码：izv1 
 
 
 ## 产品图片
