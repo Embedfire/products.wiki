@@ -8,6 +8,8 @@
 * 链接：https://pan.baidu.com/s/1ffACDr4DdgVjoV7pGIyCxQ 
 * 提取码：uhpw 
 
+emXGUI综合程序简介：http://t.cn/EKOyNBa
+
 ## 产品图片
 
 ### emXGUI实战指南
