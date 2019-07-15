@@ -8,3 +8,8 @@
 - 百度云链接：
     * 链接：https://pan.baidu.com/s/1ABhcbSxQm74-JQ-2e9HEGw 
     * 提取码：emqh 
+
+## 配套书籍
+
+### FreeRTOS内核实现与应用开发实战指南
+![FreeRTOS内核实现与应用开发实战指南](https://raw.githubusercontent.com/wiki/Embdefire/products/images/野火开源图书专栏/FreeRTOS内核实现与应用开发实战指南——基于STM32.jpg)
