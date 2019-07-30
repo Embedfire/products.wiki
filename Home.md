@@ -44,7 +44,7 @@
 * [[野火STM32H743_Pro开发板]]：<http://t.cn/EKbLrWH>
 * [[野火STM32H750_Pro开发板]]：<http://t.cn/EKbLsmu>
 * [[野火STM32F103ZET6核心板]]：<http://t.cn/AiWLuZcD>
-* [[野火STM32F103C8T6核心板]]：<http://t.cn/AiWLuZcD>
+* [[野火STM32F103C8T6核心板]]：<http://t.cn/AijFae9X>
 ***
 
 ## i_MX RT系列产品
