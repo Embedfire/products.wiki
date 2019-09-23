@@ -6,6 +6,12 @@
 * 提取码：3emm 
 
 
+若上述链接失效，请直接下载以下打包压缩的版本，内容是一样的：
+* 打包的资料盘 链接：https://pan.baidu.com/s/1vtbtNzVeWsAhlozzNCjd2Q 
+* 提取码：ib84 
+
+
+
 
 
 
