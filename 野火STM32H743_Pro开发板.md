@@ -2,8 +2,9 @@
 
 ## 资料下载链接
 野火STM32H743 Pro开发板资料链接：
-* 链接：https://pan.baidu.com/s/1cg-6oh7jVfDLBySRCZekVw 
-* 提取码：3emm 
+* 资料盘 链接：https://pan.baidu.com/s/1KxdNnKAVB_dsblIW5M_aOg 
+* 提取码：zk28 
+
 
 
 若上述链接失效，请直接下载以下打包压缩的版本，内容是一样的：
