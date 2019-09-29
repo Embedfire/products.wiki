@@ -11,9 +11,9 @@
 
 ## 产品图片
 
-### uCOS-III内核实现与应用开发实战指南
+### (含STM32及RT1052版本)uCOS-III内核实现与应用开发实战指南
 ![STM32版-uCOS-III内核实现与应用开发实战指南](https://raw.githubusercontent.com/wiki/Embdefire/products/images/野火开源图书专栏/uCOS-III内核实现与应用开发实战指南——基于STM32.jpg)
 
-![i.MX RT1052版-uCOS-III内核实现与应用开发实战指南](https://raw.githubusercontent.com/wiki/Embdefire/products/images/野火开源图书专栏/uCOS-III内核实现与应用开发实战指南——基于RT1052.jpg)
+
 
 

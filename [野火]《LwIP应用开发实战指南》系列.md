@@ -14,7 +14,6 @@
 
 ## 产品图片
 
-### LwIP应用开发实战指南
+### (含STM32及RT1052版本)LwIP应用开发实战指南
 ![STM32版-LwIP应用开发实战指南—基于STM32](https://raw.githubusercontent.com/wiki/Embdefire/products/images/野火开源图书专栏/LwIP应用开发实战指南—基于STM32.jpg)
 
-![i.MX RT1052版-LwIP应用开发实战指南—基于STM32](https://raw.githubusercontent.com/wiki/Embdefire/products/images/野火开源图书专栏/LwIP应用开发实战指南—基于RT1052.jpg)
