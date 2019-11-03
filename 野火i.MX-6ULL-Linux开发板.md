@@ -18,14 +18,13 @@ _**特别是内核和文件系统的镜像，我们会持续修复各种bug，�
 * 提取码：u2ri 
 
 
-H:\发布资料\github维基\products.wiki\images\Linux系列产品\i_MX6ULL
 
 ## 产品图片
 
 
 
 ### i.MX 6ULL S1 Pro底板
-![i.MX 6ULL S1 Pro底板](https://raw.githubusercontent.com/wiki/Embdefire/products/images/Linux系列产品/i_MX6ULL/i_MX_6ULL_S1 Pro底板.jpg)
+![i.MX 6ULL S1 Pro底板](https://raw.githubusercontent.com/wiki/Embdefire/products/images/Linux系列产品/i_MX6ULL/i_MX_6ULL_S1_Pro底板.jpg)
 
 ### i.MX 6ULL S1 Mini底板
 ![i.MX 6ULL S1 Mini底板](https://raw.githubusercontent.com/wiki/Embdefire/products/images/Linux系列产品/i_MX6ULL/i_MX_6ULL_S1_Mini底板.jpg)
