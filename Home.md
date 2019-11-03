@@ -3,7 +3,7 @@
 
 可直接按 【Ctrl+f】 快捷键在本浏览页面搜索产品型号 或 查看目录跳转。
 
-[[野火产品资料更新日志]]：<https://url.cn/5Iv5apg>
+[[野火产品资料更新日志]]：<http://t.cn/AiTKHwTt>
 
 
 
@@ -32,7 +32,7 @@
 
 ## Linux系列产品
 
-* [[野火i.MX 6ULL Linux开发板]]：<http://t.cn/EKby2aJ>
+* [[野火i.MX 6ULL Linux开发板]]：<https://url.cn/5Iv5apg>
 
 ## STM32系列产品
 
