@@ -1,6 +1,8 @@
 # 野火i.MX6ULL Linux开发板
 
 ## 资料下载链接
+目前资料还有非常多待完善的地方，我们会保证至少每周一次的频率进行更新（一般会在周五晚上更新），敬请关注。
+
 * 野火i.MX6ULL Linux开发板配套资料，适用于：
 
 1. 【i.MX 6ULL S1邮票孔接口核心板】
@@ -8,12 +10,10 @@
 3. 【i.MX 6ULL S1 Mini底板】
 4. 【i.MX 6ULL S1 Pro底板】
    
-* 链接：https://pan.baidu.com/s/1UscgNZ_Srj0BosjihvZSxA 
-* 提取码：to3d 
 
-若以上链接失效，请使用以下链接：
-* 链接：https://pan.baidu.com/s/1CLMKL8JQ_gnYj1xRwlzx6A 
-* 提取码：xhwt 
+资料链接：
+* 链接：https://pan.baidu.com/s/1g5NiXLwYYEo52iARnCbG3w 
+* 提取码：u2ri 
 
 
 
