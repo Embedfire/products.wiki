@@ -32,7 +32,7 @@
 
 ## Linux系列产品
 
-[i_MX6ULL开发板](#i_MX6ULL开发板) ：<http://t.cn/EKbMavc>
+* [[野火i.MX 6ULL Linux开发板]]：<http://t.cn/EKby2aJ>
 
 ## STM32系列产品
 
