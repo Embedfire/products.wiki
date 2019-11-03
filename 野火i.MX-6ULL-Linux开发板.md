@@ -7,7 +7,7 @@ _**特别是内核和文件系统的镜像，我们会持续修复各种bug，�
 
 * 野火i.MX6ULL Linux开发板配套资料，适用于：
 
-1. 【i.MX 6ULL S1邮票孔接口核心板】
+1. 【i.MX 6ULL S1 邮票孔接口核心板】
 2. 【i.MX 6ULL S1 BTB接口核心板】
 3. 【i.MX 6ULL S1 Mini底板】
 4. 【i.MX 6ULL S1 Pro底板】
@@ -18,15 +18,20 @@ _**特别是内核和文件系统的镜像，我们会持续修复各种bug，�
 * 提取码：u2ri 
 
 
-
+H:\发布资料\github维基\products.wiki\images\Linux系列产品\i_MX6ULL
 
 ## 产品图片
 
-### i.MX RT1052 邮票孔接口核心板
-![i.MX RT1052 邮票孔接口核心板](https://raw.githubusercontent.com/wiki/Embdefire/products/images/i_MX_RT系列产品/RT1052/i_MX_RT1052_邮票孔_核心板.jpg)
 
-### i.MX RT1052 BTB接口核心板
-![i.MX RT1052 BTB接口核心板](https://raw.githubusercontent.com/wiki/Embdefire/products/images/i_MX_RT系列产品/RT1052/i_MX_RT1052_BTB_核心板.jpg)
 
-### i.MX RT1052 Mini板
-![i.MX RT1052 Mini板](https://raw.githubusercontent.com/wiki/Embdefire/products/images/i_MX_RT系列产品/RT1052/i_MX_RT1052_MINI底板.jpg)
+### i.MX 6ULL S1 Pro底板
+![i.MX 6ULL S1 Pro底板](https://raw.githubusercontent.com/wiki/Embdefire/products/images/Linux系列产品/i_MX6ULL/i_MX_6ULL_S1 Pro底板.jpg)
+
+### i.MX 6ULL S1 Mini底板
+![i.MX 6ULL S1 Mini底板](https://raw.githubusercontent.com/wiki/Embdefire/products/images/Linux系列产品/i_MX6ULL/i_MX_6ULL_S1_Mini底板.jpg)
+
+
+### i.MX 6ULL S1 邮票孔接口核心板
+![i.MX 6ULL S1 邮票孔接口核心板1](https://raw.githubusercontent.com/wiki/Embdefire/products/images/Linux系列产品/i_MX6ULL/i_MX_6ULL_S1_邮票孔接口核心板1.jpg)
+
+![i.MX 6ULL S1 邮票孔接口核心板2](https://raw.githubusercontent.com/wiki/Embdefire/products/images/Linux系列产品/i_MX6ULL/i_MX_6ULL_S1_邮票孔接口核心板2.jpg)
