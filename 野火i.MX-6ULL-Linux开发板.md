@@ -4,9 +4,9 @@
 
 网盘的代码更新管理不方便，我们建议大家到github中下载源码，页面中包含了基本的编译说明：
 
-* [野火Qt App桌面源码github链接](https://github.com/Embdefire/ebf_linux_qt_demo)<https://github.com/Embdefire/ebf_linux_qt_demo>
-* [野火uboot源码github链接](https://github.com/Embdefire/ebf_6ull_uboot)<https://github.com/Embdefire/ebf_6ull_uboot>
-* [野火Linux内核源码github链接](https://github.com/Embdefire/ebf_6ull_linux)<https://github.com/Embdefire/ebf_6ull_linux>
+* [野火Qt App桌面源码github链接](https://github.com/Embdefire/ebf_linux_qt_demo)：<https://github.com/Embdefire/ebf_linux_qt_demo>
+* [野火uboot源码github链接](https://github.com/Embdefire/ebf_6ull_uboot)：<https://github.com/Embdefire/ebf_6ull_uboot>
+* [野火Linux内核源码github链接](https://github.com/Embdefire/ebf_6ull_linux)：<https://github.com/Embdefire/ebf_6ull_linux>
 
 ## 资料下载链接（网盘）
 目前资料还有非常多待完善的地方，我们会保证至少每周一次的频率进行更新（一般会在周五晚上更新），敬请关注。
