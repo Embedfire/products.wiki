@@ -1,5 +1,9 @@
 # 野火i.MX6ULL Linux开发板
 
+* [Qt App桌面源码链接](https://github.com/Embdefire/ebf_linux_qt_demo)
+* [uboot源码链接](https://github.com/Embdefire/ebf_6ull_uboot)
+* [Linux内核源码链接](https://github.com/Embdefire/ebf_6ull_linux)
+
 ## 资料下载链接
 目前资料还有非常多待完善的地方，我们会保证至少每周一次的频率进行更新（一般会在周五晚上更新），敬请关注。
 
@@ -11,6 +15,8 @@ _**特别是内核和文件系统的镜像，我们会持续修复各种bug，�
 2. 【i.MX 6ULL S1 BTB接口核心板】
 3. 【i.MX 6ULL S1 Mini底板】
 4. 【i.MX 6ULL S1 Pro底板】
+
+
    
 _**下载时建议先只下载“0-开发板用前必读”、“1-野火开源图书合集”和“2-硬件资料”部分，其它资料比较大，而且我们会持续更新，推荐用到的时候再下载。**_
 
