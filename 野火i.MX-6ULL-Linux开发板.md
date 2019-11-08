@@ -1,10 +1,14 @@
 # 野火i.MX6ULL Linux开发板
 
+## 资料下载链接（github）
+
+网盘的代码更新管理不方便，我们建议大家到github中下载源码，页面中包含了基本的编译说明：
+
 * [Qt App桌面源码链接](https://github.com/Embdefire/ebf_linux_qt_demo)
 * [uboot源码链接](https://github.com/Embdefire/ebf_6ull_uboot)
 * [Linux内核源码链接](https://github.com/Embdefire/ebf_6ull_linux)
 
-## 资料下载链接
+## 资料下载链接（网盘）
 目前资料还有非常多待完善的地方，我们会保证至少每周一次的频率进行更新（一般会在周五晚上更新），敬请关注。
 
 _**特别是内核和文件系统的镜像，我们会持续修复各种bug，初学用户请先不要刷固件到板载的NAND和EMMC上，推荐实验时使用SD卡制作镜像。**_
