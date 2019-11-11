@@ -43,6 +43,8 @@ _**下载时建议先只下载“0-开发板用前必读”、“1-野火开源�
 * 3-配套固件 链接：https://pan.baidu.com/s/173VY_y_dKpEhnTKkYtQS2g 
 * 提取码：zatj 
 
+* 5-编译工具链 链接：https://pan.baidu.com/s/1YGoN5pkg6TurfD4AQdJEGQ 
+* 提取码：p2e1 
 
 
 ## 产品图片
