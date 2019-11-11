@@ -29,6 +29,20 @@ _**下载时建议先只下载“0-开发板用前必读”、“1-野火开源�
 * 链接：https://pan.baidu.com/s/1g5NiXLwYYEo52iARnCbG3w 
 * 提取码：u2ri 
 
+上面的资料链接挂了，我们把独立的资料目录分开链接来提供：
+
+* 0-开发板用前必读 链接：https://pan.baidu.com/s/147FQtPKxmg6OXcPM-fH7gQ 
+* 提取码：dyrx 
+
+* 1-野火开源图书合集 链接：https://pan.baidu.com/s/1XMQHBH0rr-i-pL8N7QIFhQ 
+* 提取码：s7u6 
+
+* 2-硬件资料 链接：https://pan.baidu.com/s/1D8NqnOta9SRtOqMjM1thtQ 
+* 提取码：92rc 
+
+* 3-配套固件 链接：https://pan.baidu.com/s/173VY_y_dKpEhnTKkYtQS2g 
+* 提取码：zatj 
+
 
 
 ## 产品图片
