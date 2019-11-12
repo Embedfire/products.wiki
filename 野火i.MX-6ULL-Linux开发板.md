@@ -26,8 +26,8 @@ _**下载时建议先只下载“0-开发板用前必读”、“1-野火开源�
 
 
 资料链接：
-* 链接：https://pan.baidu.com/s/1g5NiXLwYYEo52iARnCbG3w 
-* 提取码：u2ri 
+* 链接：https://pan.baidu.com/s/1sUPeMSDt1egJmw6YSk7-DQ 
+* 提取码：v4kh 
 
 上面的资料链接挂了，我们把独立的资料目录分开链接来提供：
 
