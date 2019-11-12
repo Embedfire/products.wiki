@@ -29,7 +29,7 @@ _**下载时建议先只下载“0-开发板用前必读”、“1-野火开源�
 * 链接：https://pan.baidu.com/s/1sUPeMSDt1egJmw6YSk7-DQ 
 * 提取码：v4kh 
 
-上面的资料链接挂了，我们把独立的资料目录分开链接来提供：
+_**如果上面的资料链接挂了，使用下面独立的资料链接**_：
 
 * 0-开发板用前必读 链接：https://pan.baidu.com/s/147FQtPKxmg6OXcPM-fH7gQ 
 * 提取码：dyrx 
