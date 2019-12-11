@@ -1,6 +1,6 @@
 # [野火所有产品资料下载链接已转移至地址](http://products.embedfire.com)
 
-# 以下地址链接将不再更新，请关注：http://products.embedfire.com
+# 本页面中的链接将不再更新，请关注：http://products.embedfire.com
 
 
 本说明包含了野火电子的所有产品资料链接，包含开发板，开源图书，教学视频及模块产品等。
